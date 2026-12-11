@@ -25,7 +25,7 @@ setTimeout(f,1200)})()</script>
 <link rel="preload" href="fonts/sorts-mill-goudy-1a99d2.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/sorts-mill-goudy-2195a6.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/logo-cream.png" as="image">
-<link rel="preload" as="image" href="img/hero-640.webp" imagesrcset="img/hero-640.webp 640w, img/hero-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/duck-cut.webp" fetchpriority="high">
 <style>html{background:#6F2733}html.fl body{opacity:0}body{transition:opacity .25s ease}
 #veil{display:none;position:fixed;inset:0;z-index:100;place-items:center;background:#6F2733;opacity:1;transition:opacity .8s ease}
 html.veil #veil,html.hold #veil,#veil.out{display:grid}
@@ -41,8 +41,8 @@ html.hold .veil-in,#veil.plain .veil-in{display:none}
 .veil-line i{position:absolute;inset:0;background:#CFAE8B;transform:scaleX(0);transform-origin:left}
 @media (prefers-reduced-motion:reduce){#veil{transition:none}.veil-in{animation:none;opacity:1;transform:none}}</style>
 <noscript><style>#veil{display:none!important}html.veil{overflow:auto!important}</style></noscript>
-<link rel="stylesheet" href="fonts.css?v=2">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="fonts.css?v=3">
+<link rel="stylesheet" href="styles.css?v=3">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Whispering Brew", "description": "Café boutique at Vogue Mall, New Cairo: coffee, matcha, brunch and signature bites in an oxblood room with a giant crowned duck at its heart.", "url": "https://ahmedfakhr1.github.io/whisperingbrew-preview/", "image": "https://ahmedfakhr1.github.io/whisperingbrew-preview/img/og.jpg", "logo": "https://ahmedfakhr1.github.io/whisperingbrew-preview/img/logo-wine.png", "telephone": "+201107582444", "address": {"@type": "PostalAddress", "streetAddress": "Vogue Mall, South 90th St", "addressLocality": "New Cairo", "addressCountry": "EG"}, "servesCuisine": ["Coffee", "Matcha", "Brunch"], "hasMenu": "https://ahmedfakhr1.github.io/whisperingbrew-preview/menu.html", "sameAs": ["https://www.instagram.com/whisperingbrew/", "https://www.tiktok.com/@whisperingbrew", "https://linktr.ee/Whispering_Brew"]}</script>
 </head>
 <body class="home">
@@ -65,41 +65,42 @@ html.hold .veil-in,#veil.plain .veil-in{display:none}
 </div>
 <main id="main">
 <section class="hero" aria-label="Whispering Brew">
-<div class="hero-photo"><img data-first src="img/hero-1280.webp" srcset="img/hero-640.webp 640w, img/hero-1280.webp 1280w" sizes="100vw" alt="The giant crowned duck on the wavy red table at the heart of the Whispering Brew room" width="1280" height="1600" fetchpriority="high"></div>
-<div class="hero-cta"><h1><img src="img/logo-cream.png" alt="Whispering Brew, café boutique" width="480" height="125" fetchpriority="high"></h1><p class="hero-line">A moment of quiet whispers.</p>
-<a class="btn btn-cream" href="menu.html">See the menu</a></div>
+<div class="hero__duck"><img data-first src="img/duck-cut.webp" alt="The crowned terracotta duck, the face of Whispering Brew" width="404" height="680" fetchpriority="high"></div>
+<h1><img src="img/logo-cream.png" alt="Whispering Brew, café boutique" width="480" height="125" fetchpriority="high"></h1>
+<p class="hero-line">A moment of quiet whispers.</p>
+<a class="btn btn-cream" href="menu.html">See the menu</a>
 </section>
 
-<section class="room" id="room" aria-labelledby="room-h">
-<div class="band"><img src="img/room-1280.webp" srcset="img/room-800.webp 800w, img/room-1280.webp 1280w" sizes="100vw" alt="Amber glass-block wall, round wooden tables and slate-blue chairs in the Whispering Brew room" width="1280" height="1600" fetchpriority="low" decoding="async"></div>
-<h2 class="quiet" id="room-h">A space made to stay a little longer.</h2>
-<figure class="sign"><img src="img/sign-1280.webp" srcset="img/sign-800.webp 800w, img/sign-1280.webp 1280w" sizes="(max-width:699px) 100vw, 1120px" alt="Mirror-gold Whispering Brew letters above a glass trough of wine-red spheres and a slate-blue banquette" width="1280" height="1600" loading="lazy" decoding="async"></figure>
+<section class="pst pst--quiet" id="room" aria-labelledby="room-h">
+<p class="pst__type" aria-hidden="true">Quiet</p>
+<figure class="pst__photo"><img src="img/room-1280.webp" srcset="img/room-800.webp 800w, img/room-1280.webp 1280w" sizes="(max-width:760px) 100vw, 880px" alt="Amber glass-block wall, round wooden tables and slate-blue chairs in the Whispering Brew room" width="1280" height="1600" loading="lazy" decoding="async"></figure>
+<div class="pst__cap"><h2 class="quiet" id="room-h">A space made to stay a little longer.</h2></div>
 </section>
 
-<section class="trio beat" id="winter" aria-labelledby="winter-h">
+<figure class="sign"><div class="sign__frame"><img src="img/sign-1280.webp" srcset="img/sign-800.webp 800w, img/sign-1280.webp 1280w" sizes="100vw" alt="Mirror-gold Whispering Brew letters above a glass trough of wine-red spheres and a slate-blue banquette" width="1280" height="1600" loading="lazy" decoding="async"></div></figure>
+
+<section class="winter beat" id="winter" aria-labelledby="winter-h">
 <h2 class="quiet" id="winter-h">Three flavors, rich Belgian chocolate, and a little duck in every cup.</h2>
-<ul class="track">
-<li><figure><img src="img/classic-800.webp" alt="Classic hot chocolate with whipped cream and two white-chocolate ducks" width="800" height="600" loading="lazy" decoding="async"><figcaption>Classic</figcaption></figure></li>
-<li><figure><img src="img/midnight-orange-800.webp" alt="Midnight Orange hot chocolate with orange zest cream and a white-chocolate duck, halved oranges and rosemary around the cup" width="800" height="600" loading="lazy" decoding="async"><figcaption>Midnight Orange</figcaption></figure></li>
-<li><figure><img src="img/berry-noir-800.webp" alt="Berry Noir hot chocolate with berry cream and a white-chocolate duck, raspberries and chocolate discs around the cup" width="800" height="600" loading="lazy" decoding="async"><figcaption>Berry Noir</figcaption></figure></li>
+<ul class="tiles">
+<li><figure class="tile tile--cream tile--cup tile--one"><p class="pst__type" aria-hidden="true"><span>Classic</span></p><div class="pst__obj"><img src="img/hc-classic.webp" alt="Classic hot chocolate in a Whispering Brew cup, whipped cream and chocolate shavings with two white-chocolate ducks" width="496" height="666" loading="lazy" decoding="async"></div><figcaption class="sr-only">Classic</figcaption></figure></li>
+<li><figure class="tile tile--duct tile--cup"><p class="pst__type" aria-hidden="true"><span>Midnight</span><span>Orange</span></p><div class="pst__obj"><img src="img/hc-midnight.webp" alt="Midnight Orange hot chocolate in a Whispering Brew cup, whipped cream with orange zest and a white-chocolate duck" width="433" height="544" loading="lazy" decoding="async"></div><figcaption class="sr-only">Midnight Orange</figcaption></figure></li>
+<li><figure class="tile tile--cream tile--cup"><p class="pst__type" aria-hidden="true"><span>Berry</span><span>Noir</span></p><div class="pst__obj"><img src="img/hc-berry.webp" alt="Berry Noir hot chocolate in a Whispering Brew cup, berry cream with a white-chocolate duck" width="364" height="500" loading="lazy" decoding="async"></div><figcaption class="sr-only">Berry Noir</figcaption></figure></li>
 </ul>
 </section>
 
 <section class="matcha beat" id="matcha" aria-labelledby="matcha-h">
 <h2 class="quiet" id="matcha-h">From whisk to glass, every step slow and steady.</h2>
-<div class="pair">
-<img src="img/matcha-pour-720.webp" alt="Matcha poured from a floral ceramic bowl into a ribbed glass of milk and ice" width="720" height="900" loading="lazy" decoding="async">
-<img src="img/matcha-whisk-720.webp" alt="A bamboo whisk, floral matcha bowl and scoop on a wooden table in the sun" width="720" height="900" loading="lazy" decoding="async">
-</div>
+<ul class="tiles tiles--pair">
+<li><figure class="tile tile--ox tile--set"><p class="pst__type" aria-hidden="true"><span>Whisk</span></p><div class="pst__obj"><img src="img/matcha-whisk.webp" alt="A bamboo whisk, floral matcha bowl, scoop and steel jug" width="1000" height="633" loading="lazy" decoding="async"></div><figcaption class="sr-only">Whisk</figcaption></figure></li>
+<li><figure class="tile tile--ox tile--glass"><p class="pst__type" aria-hidden="true"><span>Glass</span></p><div class="pst__obj"><img src="img/matcha-glass.webp" alt="Iced matcha being poured into a ribbed glass of milk and ice" width="358" height="484" loading="lazy" decoding="async"></div><figcaption class="sr-only">Glass</figcaption></figure></li>
+</ul>
 </section>
 
-<section class="brunch beat" id="brunch" aria-labelledby="brunch-h">
-<h2 class="quiet" id="brunch-h">Two plates, one table, zero rush.</h2>
-<div class="pair">
-<img src="img/bagel-960.webp" alt="Salmon bagel with fries and salad beside a speckled cup of latte, in daylight" width="960" height="1200" loading="lazy" decoding="async">
-<img src="img/brunch-960.webp" alt="Bagel and omelette plates with two speckled duck cups of latte on a sunny terrace table" width="960" height="1200" loading="lazy" decoding="async">
-</div>
-<ul class="dishes"><li>Creamy Truffle Benedict</li><li>Salmon Bagel</li><li>Truffle Cheese Balls</li></ul>
+<section class="pst pst--slow" id="brunch" aria-labelledby="brunch-h">
+<p class="pst__type" aria-hidden="true">Slow</p>
+<div class="pst__obj"><img src="img/brunch-plate.webp" alt="Salmon bagel with fries and salad on a stoneware plate" width="1000" height="741" loading="lazy" decoding="async"></div>
+<div class="pst__cap"><h2 class="quiet" id="brunch-h">Two plates, one table, zero rush.</h2>
+<ul class="dishes"><li>Creamy Truffle Benedict</li><li>Salmon Bagel</li><li>Truffle Cheese Balls</li></ul></div>
 </section>
 
 <section class="visit" id="visit" aria-labelledby="visit-h">
@@ -168,7 +169,8 @@ imgs.forEach(function(i){var go=function(){step()};if(i.complete&&i.naturalWidth
 fonts.then(step,step);
 setTimeout(lift,Math.max(0,2200-performance.now()));
 addEventListener('keydown',lift);v.addEventListener('click',lift)})()</script>
-<script src="site.js?v=2" defer></script>
-<script src="motion.js?v=2" defer></script>
+<script src="site.js?v=3" defer></script>
+<script src="motion.js?v=3" defer></script>
+<script src="poster.js?v=3" defer></script>
 </body>
 </html>
