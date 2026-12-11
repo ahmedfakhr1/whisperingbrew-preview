@@ -271,3 +271,5 @@ dialog.dlg p{margin-bottom:24px;font:italic 400 1.375rem/1.35 var(--serif);text-
   .hero-line{font-size:clamp(1.4rem,1rem + .9vw,1.9rem)}
 }
 #table-form[hidden],.summary[hidden]{display:none}
+.pst{scroll-margin-top:var(--hh)}
+.pst--quiet .pst__obj,.pst--slow .pst__obj{margin-top:calc(var(--fs) * -.12)}
