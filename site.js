@@ -41,7 +41,7 @@
   if (hero && hasIO && d.body.classList.contains('home')) {
     new IntersectionObserver(function (es) {
       d.body.classList.toggle('scrolled', !es[0].isIntersecting && es[0].boundingClientRect.top < 0);
-    }, { rootMargin: '-60px 0px 0px 0px' }).observe(hero);
+    }, { rootMargin: '0px' }).observe(hero);
   }
 
   /* phone bottom bar: hides on scroll down, over the table form and over the footer */

@@ -25,7 +25,7 @@ setTimeout(f,1200)})()</script>
 <link rel="preload" href="fonts/sorts-mill-goudy-1a99d2.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/sorts-mill-goudy-2195a6.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/logo-cream.png" as="image">
-<link rel="preload" as="image" href="img/hero-640.webp" imagesrcset="img/hero-640.webp 640w, img/hero-1280.webp 1280w" imagesizes="(max-width:899px) 100vw, 780px" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-640.webp" imagesrcset="img/hero-640.webp 640w, img/hero-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
 <style>html{background:#6F2733}html.fl body{opacity:0}body{transition:opacity .25s ease}
 #veil{display:none;position:fixed;inset:0;z-index:100;place-items:center;background:#6F2733;opacity:1;transition:opacity .8s ease}
 html.veil #veil,html.hold #veil,#veil.out{display:grid}
@@ -41,8 +41,8 @@ html.hold .veil-in,#veil.plain .veil-in{display:none}
 .veil-line i{position:absolute;inset:0;background:#CFAE8B;transform:scaleX(0);transform-origin:left}
 @media (prefers-reduced-motion:reduce){#veil{transition:none}.veil-in{animation:none;opacity:1;transform:none}}</style>
 <noscript><style>#veil{display:none!important}html.veil{overflow:auto!important}</style></noscript>
-<link rel="stylesheet" href="fonts.css?v=1">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="fonts.css?v=2">
+<link rel="stylesheet" href="styles.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Whispering Brew", "description": "Café boutique at Vogue Mall, New Cairo: coffee, matcha, brunch and signature bites in an oxblood room with a giant crowned duck at its heart.", "url": "https://ahmedfakhr1.github.io/whisperingbrew-preview/", "image": "https://ahmedfakhr1.github.io/whisperingbrew-preview/img/og.jpg", "logo": "https://ahmedfakhr1.github.io/whisperingbrew-preview/img/logo-wine.png", "telephone": "+201107582444", "address": {"@type": "PostalAddress", "streetAddress": "Vogue Mall, South 90th St", "addressLocality": "New Cairo", "addressCountry": "EG"}, "servesCuisine": ["Coffee", "Matcha", "Brunch"], "hasMenu": "https://ahmedfakhr1.github.io/whisperingbrew-preview/menu.html", "sameAs": ["https://www.instagram.com/whisperingbrew/", "https://www.tiktok.com/@whisperingbrew", "https://linktr.ee/Whispering_Brew"]}</script>
 </head>
 <body class="home">
@@ -66,9 +66,9 @@ html.hold .veil-in,#veil.plain .veil-in{display:none}
 <main id="main">
 <section class="hero" aria-label="Whispering Brew">
 <h1><img src="img/logo-cream.png" alt="Whispering Brew, café boutique" width="190" height="49" fetchpriority="high"></h1>
-<div class="hero-photo"><img data-first src="img/hero-1280.webp" srcset="img/hero-640.webp 640w, img/hero-1280.webp 1280w" sizes="(max-width:899px) 100vw, 780px" alt="The giant crowned duck on the wavy red table at the heart of the Whispering Brew room" width="1280" height="1600" fetchpriority="high"></div>
-<p class="hero-line">A moment of quiet whispers.</p>
-<a class="btn btn-cream" href="menu.html">See the menu</a>
+<div class="hero-photo"><img data-first src="img/hero-1280.webp" srcset="img/hero-640.webp 640w, img/hero-1280.webp 1280w" sizes="100vw" alt="The giant crowned duck on the wavy red table at the heart of the Whispering Brew room" width="1280" height="1600" fetchpriority="high"></div>
+<div class="hero-cta"><p class="hero-line">A moment of quiet whispers.</p>
+<a class="btn btn-cream" href="menu.html">See the menu</a></div>
 </section>
 
 <section class="room" id="room" aria-labelledby="room-h">
@@ -169,7 +169,7 @@ imgs.forEach(function(i){var go=function(){step()};if(i.complete&&i.naturalWidth
 fonts.then(step,step);
 setTimeout(lift,Math.max(0,2200-performance.now()));
 addEventListener('keydown',lift);v.addEventListener('click',lift)})()</script>
-<script src="site.js?v=1" defer></script>
-<script src="motion.js?v=1" defer></script>
+<script src="site.js?v=2" defer></script>
+<script src="motion.js?v=2" defer></script>
 </body>
 </html>
